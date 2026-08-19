@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PeerMesh</string>
+    <string name="service_channel_name">PeerMesh service</string>
+    <string name="service_channel_desc">Keeps the mesh node alive in background</string>
+    <string name="service_title">PeerMesh running</string>
+    <string name="service_text">Listening for incoming P2P connections on port %1$d</string>
+
+    <string name="profile_title">Your identity</string>
+    <string name="profile_hint">Choose a username</string>
+    <string name="profile_save">Continue</string>
+
+    <string name="chats_title">Chats</string>
+    <string name="chats_empty">No contacts yet. Tap + to add one.</string>
+    <string name="add_contact">Add contact</string>
+
+    <string name="add_contact_title">Add contact</string>
+    <string name="add_contact_username">Friend username</string>
+    <string name="add_contact_ip">Friend IP (e.g. 192.168.1.42)</string>
+    <string name="add_contact_port">Port (default 4545)</string>
+    <string name="add_contact_save">Add</string>
+
+    <string name="hint_message">Type a message</string>
+    <string name="send">Send</string>
+    <string name="attach">Attach media</string>
+    <string name="status_pending">…</string>
+    <string name="status_sent">✓</string>
+    <string name="status_failed">failed</string>
+
+    <string name="err_no_username">Set a username first</string>
+    <string name="err_no_text">Empty message</string>
+    <string name="err_contact_fields">Fill all contact fields</string>
+
+    <string name="msg_text">Text</string>
+    <string name="msg_image">Image</string>
+    <string name="msg_video">Video</string>
+    <string name="msg_file_header">FILE</string>
+</resources>
